@@ -1,0 +1,64 @@
+body {
+    font-size: 12px
+}
+
+.myblock {
+    display: block
+}
+
+.padding-0 {
+    padding: 0 !important
+}
+
+.display_inline {
+    display: inline
+}
+
+.bold {
+    font-weight: 900 !important
+}
+
+.center {
+    text-align: center
+}
+
+.sque {
+    background-color: #000;
+    background-image: url(background.html);
+    background-repeat: no-repeat;
+    background-position: top center
+}
+
+.pagination {
+    margin-top: 0
+}
+
+.breadcrumb {
+    margin-bottom: 0
+}
+
+.logo {}
+
+.tdsmall {
+    font-size: 11px
+}
+
+.news-prev {
+    padding-right: 20px
+}
+
+.noty_width {
+    width: 250px !important
+}
+
+.ui-autocomplete {
+    font-size: 12px !important;
+    max-height: 250px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 20px
+}
+
+* html .ui-autocomplete {
+    height: 250px
+}
